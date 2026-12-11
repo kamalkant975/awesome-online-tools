@@ -117,6 +117,7 @@ Merge, split, compress, convert and edit PDF files in your browser.
 | [Remove Blank Pages from PDF](https://www.onlinetoolkithub.com/tools/remove-blank-pdf-pages) | Scan a PDF for blank pages and strip them out automatically. |
 | [PDF to Grayscale Converter](https://www.onlinetoolkithub.com/tools/pdf-to-grayscale) | Convert every colored page in a PDF to grayscale to save on printing costs. |
 | [Split PDF by File Size](https://www.onlinetoolkithub.com/tools/split-pdf-by-size) | Break a large PDF into smaller files that each fit under a target size. |
+| [Doc Tool Shed Invoice Builder](https://doctoolshed.com/invoice/) | Turn invoice line items into a PDF or editable Word document without an account. |
 
 <a name="image-tools"></a>
 ## Image Tools (41)
