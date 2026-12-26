@@ -362,7 +362,7 @@ Free online text tools for counting, formatting, converting, comparing and clean
 | [Vigenère Cipher Encoder/Decoder](https://www.onlinetoolkithub.com/tools/vigenere-cipher-tool) | Encode or decode text with a Vigenère cipher keyword. |
 
 <a name="utility-tools"></a>
-## Utility Tools (18)
+## Utility Tools (19)
 
 Free online utility tools for unit conversion, timers, random generators, QR codes and validators. Fast, simple and no sign-up required.
 
@@ -386,6 +386,8 @@ Free online utility tools for unit conversion, timers, random generators, QR cod
 | [Barcode Generator](https://www.onlinetoolkithub.com/tools/barcode-generator) | Generate a CODE128, EAN-13, UPC-A or CODE39 barcode from any value. |
 | [IBAN Validator](https://www.onlinetoolkithub.com/tools/iban-validator) | Check whether an IBAN is structurally valid. |
 | [Credit Card Number Validator](https://www.onlinetoolkithub.com/tools/credit-card-validator) | Check a card number against the Luhn algorithm. |
+| [Number Into Roman](https://www.numberintoroman.com/) | Free Roman numeral converter.  
+
 
 <a name="collections"></a>
 ## Collections
