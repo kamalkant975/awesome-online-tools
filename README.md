@@ -314,7 +314,8 @@ Free online calculators for finance, health, dates and everyday math — BMI, EM
 | [Age Calculator](https://www.onlinetoolkithub.com/tools/age-calculator) | Find your exact age in years, months and days. |
 | [EMI Calculator](https://www.onlinetoolkithub.com/tools/emi-calculator) | Calculate your monthly EMI, total interest and full repayment schedule for home, personal, car and other loans. |
 | [Percentage Calculator](https://www.onlinetoolkithub.com/tools/percentage-calculator) | Calculate percentages, splits and percentage change instantly. |
-| [Discount Calculator](https://www.onlinetoolkithub.com/tools/discount-calculator) | Work out the final price and savings on any discount. |
+| [Discount Calculator](https://www.onlinetoolkithub.com/tools/discount-calculator) | Work out the final price and savings on any discount. | 
+ | [Elegant Life Calculators](https://elegantlifeguides.com/calculators/) | Free home sizing, discount, percentage and date calculators with worked examples. |
 | [GST Calculator](https://www.onlinetoolkithub.com/tools/gst-calculator) | Add or remove GST from any amount at any tax rate. |
 | [Simple Interest Calculator](https://www.onlinetoolkithub.com/tools/simple-interest-calculator) | Calculate simple interest and total repayment instantly. |
 | [Compound Interest Calculator](https://www.onlinetoolkithub.com/tools/compound-interest-calculator) | See how your investment grows with compound interest. |
