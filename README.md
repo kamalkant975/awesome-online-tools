@@ -304,7 +304,7 @@ Generate meta tags, schema markup and check on-page SEO essentials.
 | [Title Tag Pixel Width Checker](https://www.onlinetoolkithub.com/tools/title-tag-pixel-width-checker) | Measure how wide your title tag renders in search results, in pixels. |
 
 <a name="calculators-tools"></a>
-## Calculators (15)
+## Calculators (16)
 
 Free online calculators for finance, health, dates and everyday math — BMI, EMI, GST, SIP and more.
 
@@ -325,6 +325,7 @@ Free online calculators for finance, health, dates and everyday math — BMI, EM
 | [SIP Calculator](https://www.onlinetoolkithub.com/tools/sip-calculator) | Estimate the future value of a monthly SIP investment. |
 | [CAGR Calculator](https://www.onlinetoolkithub.com/tools/cagr-calculator) | Calculate the compound annual growth rate between two values. |
 | [Body Fat Percentage Calculator](https://www.onlinetoolkithub.com/tools/body-fat-calculator) | Estimate body fat percentage using the U.S. Navy method. |
+| [TikTok Shop Fee Calculator](https://tiktok-shop-fee-calculator.pages.dev/) | Calculate TikTok Shop US referral fees, creator commission, payout and break-even price. |
 
 <a name="text-tools"></a>
 ## Text Tools (27)
